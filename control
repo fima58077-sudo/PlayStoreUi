@@ -1,0 +1,9 @@
+Package: com.yourname.playstoreui
+Name: PlayStoreUI
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Description: Makes the App Store look like Google Play
+Maintainer: you
+Author: you
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
